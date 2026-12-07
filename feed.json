@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04 09:00:11",
-  "supplier_file": "04.12.26.xlsx",
+  "generated_at": "2026-12-07 09:00:07",
+  "supplier_file": "07.12.26.xlsx",
   "template_file": "Përditësimi i çmimit dhe inventarit (12).xlsx",
   "items_count": 270,
   "items": [
@@ -17,7 +17,7 @@
       "name": "Shampo Vichy Dercos Energising, 200ml",
       "price_with_vat": 21.99,
       "old_price_with_vat": 21.99,
-      "stock_quantity": 50
+      "stock_quantity": 48
     },
     {
       "gtin": "3337875837149",
@@ -87,14 +87,14 @@
       "name": "Krem dielli La Roche Posay Anthelios Anti Dark Spot Fluid, SPF50+, 50ml",
       "price_with_vat": 29.99,
       "old_price_with_vat": 32.09,
-      "stock_quantity": 616
+      "stock_quantity": 615
     },
     {
       "gtin": "3337875784054",
       "name": "Larës për fytyrë Cerave Anti- Blemish Foaming Gel, 236 ml",
       "price_with_vat": 16.04,
       "old_price_with_vat": 16.04,
-      "stock_quantity": 256
+      "stock_quantity": 255
     },
     {
       "gtin": "3337875773447",
@@ -115,7 +115,7 @@
       "name": "Shampon Vichy Energy, 400ml",
       "price_with_vat": 29.46,
       "old_price_with_vat": 29.46,
-      "stock_quantity": 68
+      "stock_quantity": 67
     },
     {
       "gtin": "3337875832724",
@@ -136,7 +136,7 @@
       "name": "Krem për fytyrë La Roche Posay Rosaliac Anti-Redness Correcting Moisturizer, 40 ml",
       "price_with_vat": 33.1,
       "old_price_with_vat": 33.1,
-      "stock_quantity": 63
+      "stock_quantity": 62
     },
     {
       "gtin": "3337875863964",
@@ -171,7 +171,7 @@
       "name": "Krem La Roche-Posay Toleriane Rosaliac AR SPF30, 50ml",
       "price_with_vat": 31.9,
       "old_price_with_vat": 31.9,
-      "stock_quantity": 57
+      "stock_quantity": 54
     },
     {
       "gtin": "3337871330125",
@@ -227,7 +227,7 @@
       "name": "Krem për fytyrë Vichy Minéral 89 72H Moisture, 50 ml",
       "price_with_vat": 32.86,
       "old_price_with_vat": 32.86,
-      "stock_quantity": 37
+      "stock_quantity": 36
     },
     {
       "gtin": "3337871311346",
@@ -353,7 +353,7 @@
       "name": "Losion La Roche Posay Lipikar Baume Ap+M, 400ml",
       "price_with_vat": 32.09,
       "old_price_with_vat": 33.82,
-      "stock_quantity": 64
+      "stock_quantity": 59
     },
     {
       "gtin": "3337875586283",
@@ -374,7 +374,7 @@
       "name": "Losion hidratues CeraVe Moisturizing, 473 ml",
       "price_with_vat": 16.9,
       "old_price_with_vat": 19.43,
-      "stock_quantity": 80
+      "stock_quantity": 76
     },
     {
       "gtin": "3337875597333",
@@ -402,14 +402,14 @@
       "name": "Xhel kundër shenjave CeraVe Blemish Control Gel, 40 ml",
       "price_with_vat": 17.19,
       "old_price_with_vat": 17.19,
-      "stock_quantity": 63
+      "stock_quantity": 62
     },
     {
       "gtin": "3337875773430",
       "name": "Pastrues CeraVe Hydrating Foaming Oil, 236 ml",
       "price_with_vat": 15.29,
       "old_price_with_vat": 15.29,
-      "stock_quantity": 139
+      "stock_quantity": 133
     },
     {
       "gtin": "3337875743563",
@@ -458,14 +458,14 @@
       "name": "Losion hidratues CeraVe Intensive Moisturising Lotion, 236ml",
       "price_with_vat": 16.99,
       "old_price_with_vat": 16.99,
-      "stock_quantity": 67
+      "stock_quantity": 62
     },
     {
       "gtin": "3337875904513",
       "name": "Krem për fytyrë CeraVe Oil Control Moisturizing Gel-Cream, 52 ml",
       "price_with_vat": 20.32,
       "old_price_with_vat": 20.32,
-      "stock_quantity": 148
+      "stock_quantity": 143
     },
     {
       "gtin": "3606000560833",
@@ -556,14 +556,14 @@
       "name": "Krem La Roche-Posay Cicaplast Repairing Baume B5+ SPF50, 40ml",
       "price_with_vat": 17.79,
       "old_price_with_vat": 20.08,
-      "stock_quantity": 1725
+      "stock_quantity": 1699
     },
     {
       "gtin": "3337875863377",
       "name": "Kremë kundër akneve La Roche-Posay Effaclar Duo +M, 40ml",
       "price_with_vat": 27.73,
       "old_price_with_vat": 27.73,
-      "stock_quantity": 447
+      "stock_quantity": 442
     },
     {
       "gtin": "3337875597449",
@@ -633,7 +633,7 @@
       "name": "Balsam për buzë La Roche-Posay Cicaplast Levres Barrier Repairing, 7.5ml",
       "price_with_vat": 8.29,
       "old_price_with_vat": 8.29,
-      "stock_quantity": 61
+      "stock_quantity": 59
     },
     {
       "gtin": "3337871310714",
@@ -647,7 +647,7 @@
       "name": "Shampo për flokë Vichy Dercos Psolution kDKR8893",
       "price_with_vat": 23.59,
       "old_price_with_vat": 23.59,
-      "stock_quantity": 47
+      "stock_quantity": 44
     },
     {
       "gtin": "3337871310592",
@@ -710,7 +710,7 @@
       "name": "Pudër e lëngshme Vichy Dermablend 3D Correction, Nude 25, 30ml",
       "price_with_vat": 33.5,
       "old_price_with_vat": 33.5,
-      "stock_quantity": 11
+      "stock_quantity": 10
     },
     {
       "gtin": "3337875585187",
@@ -766,21 +766,21 @@
       "name": "Deodorant Vichy Clinical Control Deodorant 96h Women, 50ml",
       "price_with_vat": 15.99,
       "old_price_with_vat": 16.79,
-      "stock_quantity": 58
+      "stock_quantity": 55
     },
     {
       "gtin": "3337875816847",
       "name": "Krem La Roche-Posay Cicaplast Baume B5+, 100ml",
       "price_with_vat": 21.99,
       "old_price_with_vat": 23.53,
-      "stock_quantity": 1077
+      "stock_quantity": 1013
     },
     {
       "gtin": "3337875816809",
       "name": "Krem për fytyrë La Roche-Posay Cicaplast Baume B5+, 40 ml",
       "price_with_vat": 14.99,
       "old_price_with_vat": 17.03,
-      "stock_quantity": 1045
+      "stock_quantity": 1024
     },
     {
       "gtin": "3337875548533",
@@ -843,7 +843,7 @@
       "name": "Krem për fytyrë Vichy Neovadiol Peri-Menopause, Day, Normal Skin, 50ml",
       "price_with_vat": 47.2,
       "old_price_with_vat": 47.2,
-      "stock_quantity": 18
+      "stock_quantity": 17
     },
     {
       "gtin": "3337875762908",
@@ -864,7 +864,7 @@
       "name": "Krem për fytyrë Vichy Liftactiv Supreme, 50ml",
       "price_with_vat": 44.52,
       "old_price_with_vat": 44.52,
-      "stock_quantity": 19
+      "stock_quantity": 18
     },
     {
       "gtin": "3337871323332",
@@ -969,7 +969,7 @@
       "name": "Serum Vichy Liftactiv C, 20ml",
       "price_with_vat": 53.08,
       "old_price_with_vat": 53.08,
-      "stock_quantity": 71
+      "stock_quantity": 70
     },
     {
       "gtin": "3337875549530",
@@ -983,7 +983,7 @@
       "name": "Krem Vichy Capital Soleil Anti-Dark Spot 3in1 SPF 50+, 50ml",
       "price_with_vat": 29.6,
       "old_price_with_vat": 29.6,
-      "stock_quantity": 392
+      "stock_quantity": 391
     },
     {
       "gtin": "3337871323622",
@@ -1067,7 +1067,7 @@
       "name": "Pastrues La Roche Posay Toleriane Caring Wash, 400ml",
       "price_with_vat": 25.69,
       "old_price_with_vat": 25.69,
-      "stock_quantity": 78
+      "stock_quantity": 77
     },
     {
       "gtin": "3337872413711",
@@ -1095,14 +1095,14 @@
       "name": "Krem hidratues La Roche Posay Effaclar H Iso-Biome, 40ml",
       "price_with_vat": 28.72,
       "old_price_with_vat": 30.73,
-      "stock_quantity": 120
+      "stock_quantity": 117
     },
     {
       "gtin": "3337875607254",
       "name": "Krem Vichy Liftactiv Collagen, 50 ml",
       "price_with_vat": 55.18,
       "old_price_with_vat": 62.86,
-      "stock_quantity": 105
+      "stock_quantity": 100
     },
     {
       "gtin": "3337875543248",
@@ -1116,28 +1116,28 @@
       "name": "Xhel Pastrues La Roche Posay Effaclar Foaming Gel, 200ml",
       "price_with_vat": 17.52,
       "old_price_with_vat": 17.52,
-      "stock_quantity": 355
+      "stock_quantity": 350
     },
     {
       "gtin": "3337872411991",
       "name": "Xhel Pastrues La Roche-Posay Effaclar Foaming Gel, 400ml",
       "price_with_vat": 27.87,
       "old_price_with_vat": 27.87,
-      "stock_quantity": 405
+      "stock_quantity": 395
     },
     {
       "gtin": "3337875708289",
       "name": "Xhel pastrues La Roche-Posay Effaclar Micro-Peeling Purifying, 400 ml",
       "price_with_vat": 30.87,
       "old_price_with_vat": 30.87,
-      "stock_quantity": 212
+      "stock_quantity": 210
     },
     {
       "gtin": "3337875708265",
       "name": "Xhel Pastrues La Roche-Posay, Effaclar Micro-Peeling Gel, 200ml",
       "price_with_vat": 21.71,
       "old_price_with_vat": 21.71,
-      "stock_quantity": 243
+      "stock_quantity": 237
     },
     {
       "gtin": "3337875597203",
@@ -1172,7 +1172,7 @@
       "name": "Krem për duar La Roche Posay, 50ml",
       "price_with_vat": 12.2,
       "old_price_with_vat": 14.03,
-      "stock_quantity": 87
+      "stock_quantity": 86
     },
     {
       "gtin": "3337875583589",
@@ -1207,7 +1207,7 @@
       "name": "Pastrues La Roche-Posay Lipikar Syndet Ap+, 400 ml",
       "price_with_vat": 26.83,
       "old_price_with_vat": 26.83,
-      "stock_quantity": 54
+      "stock_quantity": 53
     },
     {
       "gtin": "3337872413735",
@@ -1235,7 +1235,7 @@
       "name": "Krem hidratues La Roche Posay Toleriane Sensitive, 40ml",
       "price_with_vat": 25.9,
       "old_price_with_vat": 29.78,
-      "stock_quantity": 90
+      "stock_quantity": 87
     },
     {
       "gtin": "3337875588676",
@@ -1256,7 +1256,7 @@
       "name": "Krem për lëkurë të thatë CeraVe, 340 g",
       "price_with_vat": 23.8,
       "old_price_with_vat": 23.8,
-      "stock_quantity": 79
+      "stock_quantity": 77
     },
     {
       "gtin": "3337875660570",
@@ -1270,7 +1270,7 @@
       "name": "Krem hidratues për lëkurë të thatë CeraVe, 340 g",
       "price_with_vat": 16.99,
       "old_price_with_vat": 20.53,
-      "stock_quantity": 275
+      "stock_quantity": 270
     },
     {
       "gtin": "3337875684095",
@@ -1298,14 +1298,14 @@
       "name": "Pastrues për lëkurë të yndyrshme CeraVe Foaming Cleanser, 473 ml",
       "price_with_vat": 18.99,
       "old_price_with_vat": 21.84,
-      "stock_quantity": 132
+      "stock_quantity": 130
     },
     {
       "gtin": "3337875597180",
       "name": "Emulsion pastrimi për lëkurë CeraVe 236 ml",
       "price_with_vat": 10.99,
       "old_price_with_vat": 10.99,
-      "stock_quantity": 324
+      "stock_quantity": 320
     },
     {
       "gtin": "3337875597272",
@@ -1333,7 +1333,7 @@
       "name": "Krem Hidratues CeraVe, 177ml",
       "price_with_vat": 11.87,
       "old_price_with_vat": 12.7,
-      "stock_quantity": 225
+      "stock_quantity": 224
     },
     {
       "gtin": "3337872412516",
@@ -1354,14 +1354,14 @@
       "name": "Serum për lëkurë të yndyrshme La Roche-Posay Effaclar Ultra Concentrated, 30 ml",
       "price_with_vat": 43.9,
       "old_price_with_vat": 43.9,
-      "stock_quantity": 29
+      "stock_quantity": 28
     },
     {
       "gtin": "3337871316600",
       "name": "Krem pudër Vichy Dermablend Nude 25, 30ml",
       "price_with_vat": 33.5,
       "old_price_with_vat": 33.5,
-      "stock_quantity": 30
+      "stock_quantity": 28
     },
     {
       "gtin": "3337871328801",
@@ -1389,7 +1389,7 @@
       "name": "Ujë termal Vichy Mineralizing, 150 ml",
       "price_with_vat": 12.88,
       "old_price_with_vat": 12.88,
-      "stock_quantity": 37
+      "stock_quantity": 36
     },
     {
       "gtin": "3337871316624",
@@ -1508,7 +1508,7 @@
       "name": "Losion për lëkurë La Roche Posay Eau Thermale, 150 ml",
       "price_with_vat": 12.19,
       "old_price_with_vat": 12.19,
-      "stock_quantity": 121
+      "stock_quantity": 120
     },
     {
       "gtin": "3337875735742",
@@ -1522,14 +1522,14 @@
       "name": "Krem për sy La Roche Posay Toleriane Dermallergo, 20 ml",
       "price_with_vat": 26.89,
       "old_price_with_vat": 26.89,
-      "stock_quantity": 14
+      "stock_quantity": 13
     },
     {
       "gtin": "3337875837804",
       "name": "Serum për lëkurë La Roche Posay, 30 ml",
       "price_with_vat": 49.09,
       "old_price_with_vat": 49.09,
-      "stock_quantity": 12
+      "stock_quantity": 11
     },
     {
       "gtin": "3337875806923",
@@ -1543,7 +1543,7 @@
       "name": "Losion trupi ultra-hidratues La Roche Posay",
       "price_with_vat": 25.29,
       "old_price_with_vat": 25.29,
-      "stock_quantity": 72
+      "stock_quantity": 71
     },
     {
       "gtin": "3337875528108",
@@ -1557,7 +1557,7 @@
       "name": "Letër kundër akneve La Roche Posay, 22 copë",
       "price_with_vat": 13.09,
       "old_price_with_vat": 13.09,
-      "stock_quantity": 89
+      "stock_quantity": 87
     },
     {
       "gtin": "3337875890069",
@@ -1592,7 +1592,7 @@
       "name": "Krem për fytyrë Vichy Minéral 89 72H Moisture, 50 ml",
       "price_with_vat": 32.19,
       "old_price_with_vat": 32.19,
-      "stock_quantity": 29
+      "stock_quantity": 28
     },
     {
       "gtin": "3337875862097",
@@ -1613,7 +1613,7 @@
       "name": "Serum Vichy per fytyre me Collagen",
       "price_with_vat": 51.09,
       "old_price_with_vat": 51.09,
-      "stock_quantity": 60
+      "stock_quantity": 57
     },
     {
       "gtin": "3337875916998",
@@ -1634,7 +1634,7 @@
       "name": "Krem dite për fytyrë Vichy Neovadiol Rose Platinium, 50 ml",
       "price_with_vat": 45.99,
       "old_price_with_vat": 45.99,
-      "stock_quantity": 12
+      "stock_quantity": 10
     },
     {
       "gtin": "3337875646796",
@@ -1690,7 +1690,7 @@
       "name": "Xhel pastrues fytyre CeraVe Blemish Control Cleanser, lëkurë akneike, 473ml, i bardhë",
       "price_with_vat": 20.8,
       "old_price_with_vat": 20.8,
-      "stock_quantity": 86
+      "stock_quantity": 85
     },
     {
       "gtin": "3337875925341",
@@ -1711,7 +1711,7 @@
       "name": "Fasha hidrokolloide CeraVe Blemish Barrier Patches, 22 copë, për papërsosmëri lëkure, pa ngjyrë",
       "price_with_vat": 10.8,
       "old_price_with_vat": 10.8,
-      "stock_quantity": 76
+      "stock_quantity": 74
     },
     {
       "gtin": "3337875903493",
@@ -1725,7 +1725,7 @@
       "name": "Krem hidratues CeraVe Intensive Moisturizing Cream, për lëkurë shumë të thatë, 340 g, e bardhë",
       "price_with_vat": 18.6,
       "old_price_with_vat": 18.6,
-      "stock_quantity": 54
+      "stock_quantity": 51
     },
     {
       "gtin": "3337875902830",
@@ -1753,7 +1753,7 @@
       "name": "Shampo flokësh Vichy Dercos Anti-Dandruff Advanced Action, kundër zbokthit, 200ml, e bardhë",
       "price_with_vat": 24.1,
       "old_price_with_vat": 24.1,
-      "stock_quantity": 102
+      "stock_quantity": 101
     },
     {
       "gtin": "3337875905596",
@@ -1795,7 +1795,7 @@
       "name": "Emulsion hidratues CeraVe Moisturising Lotion, 236ml, pa aromë, për lëkurë të thatë",
       "price_with_vat": 13.9,
       "old_price_with_vat": 13.9,
-      "stock_quantity": 230
+      "stock_quantity": 226
     },
     {
       "gtin": "3337875905633",
@@ -1809,21 +1809,21 @@
       "name": "Krem dite Vichy Liftactiv Collagen Specialist 16, SPF 50, 50 ml, i kuq",
       "price_with_vat": 61.9,
       "old_price_with_vat": 61.9,
-      "stock_quantity": 23
+      "stock_quantity": 22
     },
     {
       "gtin": "3337875905626",
       "name": "Krem hidratues CeraVe Moisturising Cream, refill, 454 g, i bardhë",
       "price_with_vat": 13.5,
       "old_price_with_vat": 13.5,
-      "stock_quantity": 29
+      "stock_quantity": 28
     },
     {
       "gtin": "3337875903189",
       "name": "Serum fytyre CeraVe Skin Renewing Vitamin C, 10% vitaminë C, 30 ml, i bardhë",
       "price_with_vat": 29.6,
       "old_price_with_vat": 29.6,
-      "stock_quantity": 43
+      "stock_quantity": 42
     },
     {
       "gtin": "3337875945790",
@@ -1865,7 +1865,7 @@
       "name": "Krem fytyre La Roche-Posay Effaclar Duo+M Unifiant Light, kundër akneve, për lëkurë të yndyrshme, me ngjyrë",
       "price_with_vat": 26.19,
       "old_price_with_vat": 26.19,
-      "stock_quantity": 30
+      "stock_quantity": 27
     },
     {
       "gtin": "3337875736459",
@@ -1886,7 +1886,7 @@
       "name": "Shampo për flokë Vichy Ultra-Soothing, 200 ml",
       "price_with_vat": 22.39,
       "old_price_with_vat": 22.39,
-      "stock_quantity": 20
+      "stock_quantity": 18
     },
     {
       "gtin": "3337875486736",
